@@ -1,0 +1,2 @@
+# guitar-tab-transcriber
+ギターの弾いてみた動画からTAB譜を自動生成するWebアプリケーション
